@@ -1,0 +1,42 @@
+.explore {
+    background: #0737e8;
+    color: white;
+    padding: 70px 8%;
+    min-height: 650px;
+}
+
+.explore-top {
+    display: flex;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.explore-content {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    width: 58%;
+    height: 440px;
+}
+
+.footer{
+    background-color: #151515;
+    color: #f5f5f5;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 85px;
+}
+
+.footer-content {
+    display: grid;
+    gap: 70px;
+}
+
+.copyright {
+    margin-top: 80px;
+    font-size: 12px;
+}
